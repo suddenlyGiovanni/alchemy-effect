@@ -42,5 +42,8 @@
     "@effect/platform-node": {
       "optional": true
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
